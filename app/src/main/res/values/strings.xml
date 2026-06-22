@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AlumnosPractica</string>
+    <string name="titulo_lista">Lista de Alumnos</string>
+    <string name="logo_desc">Logo UTEQ</string>
+    <string name="cargando_alumnos">Cargando alumnos...</string>
+    <string name="configurar_supabase_api_key">Configure SUPABASE_API_KEY en local.properties para consultar Supabase.</string>
+    <string name="error_procesando_datos">Error procesando datos:\n%1$s</string>
+    <string name="error_api">Error API:\n%1$s</string>
+</resources>
